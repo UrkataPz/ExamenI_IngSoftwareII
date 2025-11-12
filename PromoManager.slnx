@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PromoManager.API/PromoManager.API.csproj" />
+  <Project Path="PromoManager.Application/PromoManager.Application.csproj" />
+  <Project Path="PromoManager.Domain/PromoManager.Domain.csproj" />
+  <Project Path="PromoManager.Infrastructure/PromoManager.Infrastructure.csproj" Id="66e0e586-2599-4828-acfe-f3499849ddce" />
+</Solution>

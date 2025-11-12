@@ -1,0 +1,11 @@
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\bin\Debug\net8.0\PromoManager.Domain.deps.json
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\bin\Debug\net8.0\PromoManager.Domain.dll
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\bin\Debug\net8.0\PromoManager.Domain.pdb
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\obj\Debug\net8.0\PromoManager.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\obj\Debug\net8.0\PromoManager.Domain.AssemblyInfoInputs.cache
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\obj\Debug\net8.0\PromoManager.Domain.AssemblyInfo.cs
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\obj\Debug\net8.0\PromoManager.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\obj\Debug\net8.0\PromoManager.Domain.dll
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\obj\Debug\net8.0\refint\PromoManager.Domain.dll
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\obj\Debug\net8.0\PromoManager.Domain.pdb
+C:\Users\Peraz\Downloads\PromoManager\PromoManager.Domain\obj\Debug\net8.0\ref\PromoManager.Domain.dll
